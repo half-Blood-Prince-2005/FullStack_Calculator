@@ -111,4 +111,3 @@ This app not only performs calculations but also **stores and displays your calc
 
 ---
 
-Would you like me to make it **aesthetic with emojis and GitHub badges** (like Node.js version, license, etc.) or keep it **minimal & professional**?
